@@ -1,0 +1,40 @@
+Field recordings under the film's ambience (tools/sound/ambience.py, the stem "field").
+
+All three are cut from recordings in the sound libraries of the U.S. National Park Service,
+which are in the public domain ("may be downloaded and used without limitation; however,
+please credit the 'National Park Service' where appropriate"). Credit: National Park Service.
+
+wind-calm.flac   0-24 s of "Strong wind blowing through trees" (binaural), Lower Geyser Basin,
+                 Yellowstone National Park: a lull in it
+wind-gust.flac   92-112 s of the same recording: the wind at its strongest
+                 https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm
+                 file: yell-040201LowerGeyserBasinWindInTreesBinaural01011.mp3
+wind-rush.flac   220-232 s of "Tundra ambient", Medicine Bow Trail, Rocky Mountain National Park
+                 (mono): open wind rushing past
+                 https://www.nps.gov/romo/learn/photosmultimedia/soundlibrary.htm
+                 file: romo-TundraAmbientROMO6916MedicineBowTrailFinal1.mp3
+                 (both under https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/)
+
+What was done to them: cut to these stretches, resampled to 48 kHz where needed, high-passed
+at 150 Hz (the rumble of wind on the microphone; the film's own low wind is computed), each
+brought to -26 LUFS, stored as 16-bit FLAC. The sources are 192 kbit/s MP3.
+
+Chosen by measurement, not by ear (earshot, window by window over each whole recording): the
+stretches with the least in them besides wind (no vehicle, bird, thunder or rain readings).
+
+The fox's call (the stem "fox"), from the same libraries and on the same terms. Credit: National Park Service.
+
+fox-bark.flac    2.345-3.70 s of "Red Fox" ("a red fox emits a series of yowls during a quiet night"),
+                 Yellowstone National Park: the second of its four calls, the shortest and the quietest
+                 https://www.nps.gov/yell/learn/photosmultimedia/sounds-redfox.htm
+                 file: yell-YELLMJ23200837redfox.mp3 (same folder as the others)
+
+What was done to it: mixed to mono, resampled to 48 kHz, high-passed at 250 Hz, a 12 ms fade in and the
+last 0.35 s of its own echo faded out, its peak brought to -6 dBFS, stored as 16-bit FLAC. Chosen by
+measurement (earshot describe on each call): this one reads "a dog barking" z +4.4, with the least of the
+crow-like reading the louder calls have (AudioSet Caw 0.15 against 0.59 and 0.65).
+
+music-a1.mp3
+  The film's music: take A1 of four generated on 2026-12-18 with ElevenLabs Music v2.5
+  through Higgsfield (instrumental, 64 s, piano and strings), chosen by the owner by ear.
+  Used as generated; tools/sound/music.py lays it under the ambience.

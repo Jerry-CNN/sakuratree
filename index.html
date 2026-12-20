@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./assets/icon.svg" />
+    <title>SakuraTree</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #07060b; overflow: hidden; }
+      canvas { display: block; width: 100vw; height: 100vh; }
+      #hint {
+        position: fixed; left: 24px; bottom: 20px; margin: 0;
+        font: 12px/1.6 "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+        letter-spacing: 0.08em; color: rgba(255, 226, 214, 0.72);
+        text-shadow: 0 1px 8px rgba(20, 4, 10, 0.8);
+        transition: opacity 1.6s ease; pointer-events: none; user-select: none;
+      }
+      #hint.hidden { opacity: 0; }
+      #hint kbd { font: inherit; padding: 1px 6px; border: 1px solid rgba(255, 226, 214, 0.35); border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <p id="hint" class="hidden"><kbd>F</kbd> 全屏 · <kbd>S</kbd> 保存 4K 壁纸 · 移动鼠标环顾</p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

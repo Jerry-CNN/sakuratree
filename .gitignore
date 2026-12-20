@@ -1,0 +1,6 @@
+node_modules
+dist
+renders
+__pycache__
+# reference pictures used while making it (among them the painting it follows): kept locally
+refs
